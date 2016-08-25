@@ -62,3 +62,6 @@ The equivalent of the service utility would be:
    `$ sudo invoke-rc.d cups [ status | start | stop ]`  
   
 
+## Upstart
+
+a black hole yet
