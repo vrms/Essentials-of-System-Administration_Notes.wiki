@@ -41,3 +41,10 @@ weirdly on my system (vagrant ubuntu 1404) all chkconfig commands (i.e. `chkconf
   
 was replaced by **sysv-rc-conf** which provides equivalent functionality  
 i.e. `sysv-rc-conf --list [service_name]` returns the run levels the [service_name] runs on
+
+## 4.7 Services
+
+services trigger scripts living in `/etc/init.d`
+
+basic command `sudo service [service_name] [start, stop, restart, status]`  
+`sudo service --status-all` shows status of all existing services
