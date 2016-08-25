@@ -33,7 +33,11 @@ RHEL **runlevel 3** includes networking
 RHEL **runlevel 5** includes networking and X  
 **runlevel 4** is not used
 
-## chkconfig
+## 4.6 chkconfig
 ...  queries and configures which runlevel each system services has to run in
 
 weirdly on my system (vagrant ubuntu 1404) all chkconfig commands (i.e. `chkconfig --list cron` which should show the runlevel `cron` is supposed to run in) return a "_chkconfig: command not found_" error
+ .... seems all this does not exist any longer (at least in ubuntu)  
+  
+was replaced by **sysv-rc-conf** which provides equivalent functionality  
+i.e. `sysv-rc-conf --list [service_name]` returns the run levels the [service_name] runs on
