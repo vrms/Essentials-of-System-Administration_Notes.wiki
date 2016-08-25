@@ -64,7 +64,7 @@ The equivalent of the service utility would be:
   
 ## Upstart
 
-a black hole yet
+... a black hole yet
 
 ## Systemd
 
@@ -88,5 +88,21 @@ in opposition to Upstart and SysVinit systemd uses .service files Instead of bas
 ... is the main utility for managing services  
   
 basic syntax is: `$ systemctl [options] command [name]`  
+  
+- show status of everything that systemd controls:
+`$ systemctl`
+- show all available services:
+`$ systemctl list-units -t service --all`
+- show only active services:
+`$ systemctl list-units -t service`
+- Start or activate one or more units
+`$ sudo systemctl start foo` 
+`$ sudo systemctl start foo.service` 
+`$ sudo systemctl start /path/to/foo.service`
+- To stop (deactivate):
+`$ sudo systemctl stop foo.service`
+- enable/disable a service:
+`$ sudo systemctl enable sshd.service`
+`$ sudo systemctl disable sshd.service`  
   
 
