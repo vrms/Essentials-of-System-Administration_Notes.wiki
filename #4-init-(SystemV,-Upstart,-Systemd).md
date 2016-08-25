@@ -46,5 +46,6 @@ i.e. `sysv-rc-conf --list [service_name]` returns the run levels the [service_na
 
 services trigger scripts living in `/etc/init.d`
 
-basic command `sudo service [service_name] [start, stop, restart, status]`  
-`sudo service --status-all` shows status of all existing services
+**basic command** `sudo service [service_name] [start, stop, restart, status]`  
+
+**status of all existing services** `sudo service --status-all`
