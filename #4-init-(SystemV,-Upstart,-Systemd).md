@@ -19,3 +19,15 @@ there are 2 **init** methods around ... the original (now legacy) SystemV, Upsta
 many wars have been fought around whether Upstart or systemd is regardied to be the best idea.  
 
 At present is seems **systemd** has "_won the war_" as it is been adopted by all major (enterprise) Distributions (RHEL as well as debian family)
+
+** #4.3 SysVinit runlevels
+
+**Runlevel 0** reserved for the system halt state  
+**runlevel 1** for single-user mode  
+**runlevel 6** for system reboot  
+
+The remaining runlevels are used to define what services are running for a normal system and different distributions define them somewhat differently.
+
+RHEL **runlevel 2** running system without networking, nor X 
+RHEL **runlevel 3** includes networking
+RHEL **runlevel 5** includes networking and X
