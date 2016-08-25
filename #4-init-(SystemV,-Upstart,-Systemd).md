@@ -86,4 +86,7 @@ in opposition to Upstart and SysVinit systemd uses .service files Instead of bas
 ## **4.13 systemctl** 
 
 ... is the main utility for managing services  
-basic syntax is: `$ systemctl [options] command [name]`
+  
+basic syntax is: `$ systemctl [options] command [name]`  
+  
+
