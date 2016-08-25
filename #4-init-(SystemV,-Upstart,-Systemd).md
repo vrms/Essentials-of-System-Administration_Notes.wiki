@@ -62,7 +62,21 @@ The equivalent of the service utility would be:
    `$ sudo invoke-rc.d cups [ status | start | stop ]`  
   
   
-
 ## Upstart
 
 a black hole yet
+
+## Systemd
+
+features of the systemd system and session manager include:
+- compatibility with SysVinit scripts
+- faster boot time than previous systems
+- aggressive parallelization capabilities
+- Uses socket and D-Bus activation for starting services
+- Replaces shell scripts with programs
+- Offers on-demand starting of daemons
+- Keeps track of processes using cgroups
+- Supports creating snapshots and restoring of the system state
+- Maintains mount and automount points
+- Implements an elaborate transactional dependency-based service control logic
+- Can work as a drop-in replacement for SysVinit.
