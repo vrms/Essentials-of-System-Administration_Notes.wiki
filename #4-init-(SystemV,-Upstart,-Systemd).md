@@ -28,6 +28,10 @@ At present is seems **systemd** has "_won the war_" as it is been adopted by all
 
 The remaining runlevels are used to define what services are running for a normal system and different distributions define them somewhat differently.
 
-RHEL **runlevel 2** running system without networking, nor X 
-RHEL **runlevel 3** includes networking
-RHEL **runlevel 5** includes networking and X
+RHEL **runlevel 2** running system without networking, nor X  
+RHEL **runlevel 3** includes networking  
+RHEL **runlevel 5** includes networking and X  
+**runlevel 4** is not used
+
+## chkconfig
+...  queries and configures which runlevel each system services has to run in
