@@ -35,3 +35,5 @@ RHEL **runlevel 5** includes networking and X
 
 ## chkconfig
 ...  queries and configures which runlevel each system services has to run in
+
+weirdly on my system (vagrant ubuntu 1404) all chkconfig commands (i.e. `chkconfig --list cron` which should show the runlevel `cron` is supposed to run in) return a "_chkconfig: command not found_" error
