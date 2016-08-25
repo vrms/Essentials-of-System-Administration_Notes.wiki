@@ -56,7 +56,7 @@ The Starting and stopping services with `service` is only effective during the c
 On Debian-based systems the above utilities will work only if you have installed the sysvinit-utils and chkconfig packages, as in: `$ sudo apt-get install sysvinit-utils chkconfig`  
   
 However, recent versions of Ubuntu no longer package chkconfig so one uses the  
-   `update-rc.d utility`  
+   `update-rc.d` utility   
 The equivalent of the service utility would be:  
    `$ sudo invoke-rc.d cups [ status | start | stop ]`  
   
