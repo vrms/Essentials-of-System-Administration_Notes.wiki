@@ -80,3 +80,5 @@ features of the systemd system and session manager include:
 - Maintains mount and automount points
 - Implements an elaborate transactional dependency-based service control logic
 - Can work as a drop-in replacement for SysVinit.
+
+in opposition to Upstart and SysVinit systemd uses .service files Instead of bash scripts. Furthermore, systemd sorts all daemons into their own Linux cgroups (control groups).  
