@@ -14,3 +14,8 @@ All those tasks have to executed in the right sequence and as fast as possible
 - configures all aspects of the environment
 - starts the processes needed for logging into the system
 - works closely with the kernel cleaning up after processes when they terminate
+
+there are 2 **init** methods around ... the original (now legacy) SystemV, Upstart and Systemd.
+many wars have been fought around whether Upstart or systemd is regardied to be the best idea.  
+
+At present is seems **systemd** has "_won the war_" as it is been adopted by all major (enterprise) Distributions (RHEL as well as debian family)
