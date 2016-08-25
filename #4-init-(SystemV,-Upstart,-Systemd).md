@@ -83,7 +83,7 @@ features of the systemd system and session manager include:
 
 in opposition to Upstart and SysVinit systemd uses .service files Instead of bash scripts. Furthermore, systemd sorts all daemons into their own Linux cgroups (control groups).  
 
-## **#4.13 systemctl** 
+## **4.13 systemctl** 
 
 ... is the main utility for managing services  
 basic syntax is: `$ systemctl [options] command [name]`
