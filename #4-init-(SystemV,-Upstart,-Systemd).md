@@ -48,4 +48,13 @@ services trigger scripts living in `/etc/init.d`
 
 **basic command** `sudo service [service_name] [start, stop, restart, status]`  
 
-**status of all existing services** `sudo service --status-all`
+**status of all existing services** `sudo service --status-all`  
+  
+
+The Starting and stopping services with `service` is only effective during the current session of the system and do not survive a reboot. To cause a particular service to be turned on or not during system initialization, on Red Hat-based systems one uses chkconfig (or relevant packages on deb/ubuntu systems) as described earlier.  
+  
+On Debian-based systems the above utilities will work only if you have installed the sysvinit-utils and chkconfig packages, as in: `$ sudo apt-get install sysvinit-utils chkconfig`  
+  
+However, recent versions of Ubuntu no longer package chkconfig so one uses the `update-rc.d utility`  
+The equivalent of the service utility would be: `$ sudo invoke-rc.d cups [ status | start | stop ]`  
+  
