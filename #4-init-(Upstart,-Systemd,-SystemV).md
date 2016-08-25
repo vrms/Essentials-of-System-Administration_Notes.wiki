@@ -13,3 +13,4 @@ All those tasks have to executed in the right sequence and as fast as possible
 - coordinates the later stages of the boot process  
 - configures all aspects of the environment
 - starts the processes needed for logging into the system
+- works closely with the kernel cleaning up after processes when they terminate
