@@ -57,6 +57,8 @@ On Debian-based systems the above utilities will work only if you have installed
   
 However, recent versions of Ubuntu no longer package chkconfig so one uses the  
    `update-rc.d` utility   
+  
 The equivalent of the service utility would be:  
    `$ sudo invoke-rc.d cups [ status | start | stop ]`  
   
+
