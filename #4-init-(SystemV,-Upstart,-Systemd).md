@@ -106,3 +106,9 @@ basic syntax is: `$ systemctl [options] command [name]`
 `$ sudo systemctl disable sshd.service`  
   
 
+_some systemctl commands in the above can be run as non-root user, others require running as root or with sudo._  
+  
+SysVinit to Systemd Cheatsheet at **https://fedoraproject.org/wiki/SysVinit_to_Systemd_Cheatsheet**  
+  
+  
+
