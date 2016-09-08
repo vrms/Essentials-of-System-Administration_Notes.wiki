@@ -1,0 +1,11 @@
+## /usr 
+
+**/usr** ... can be imagined as sor tof a secondary hierarchy. It is used for files which are not needed for system booting.  
+  
+**/usr** ... needs not be located on the same partition as **/** and can be shared among hosts using the same system architecture across a network 
+  
+**/usr** ... typically contains read-only data (like binaries which are not needed in single user mode)  
+  
+**/usr/local** ... stores ocal binaries and such 
+  
+**/usr/share/man** ... has man pages
