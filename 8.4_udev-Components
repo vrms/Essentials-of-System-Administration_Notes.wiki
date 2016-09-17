@@ -1,0 +1,16 @@
+### UDEV Components
+
+udev runs as a daemon (either udevd or systemd-udevd) and monitors a netlink socket.  
+When new devices are initialized or removed, the uevent kernel facility sends a message through the socket  
+upon receipt ot such a message udev takes appropriate action creating or removing device nodes of the right names and properties according to the rules  
+  
+The three components of udev are: 
+1. The **libudev library** which allows access to information about the devices
+2. The **udevd daemon** that manages the `/dev` directory
+3. The **udevadm** utility for control and diagnostic
+  
+The cleanest way to use udev is to have a pure system; the /dev directory is empty upon the initial kernel boot, and then is populated with device nodes as needed  
+When used this way, one must boot using an initramfs image, which may contain a set of preliminary device nodes as well as the the udev infrastructure
+
+
+  

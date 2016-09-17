@@ -1,4 +1,4 @@
-### Devies and UDEV
+### Devices and UDEV
   
 **UDEV**  
 
