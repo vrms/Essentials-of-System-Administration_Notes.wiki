@@ -9,8 +9,7 @@ The three components of udev are:
 2. The **udevd daemon** that manages the `/dev` directory
 3. The **udevadm** utility for control and diagnostic
   
-The cleanest way to use udev is to have a pure system; the /dev directory is empty upon the initial kernel boot, and then is populated with device nodes as needed  
-When used this way, one must boot using an initramfs image, which may contain a set of preliminary device nodes as well as the the udev infrastructure
+The cleanest way to use udev is to have a pure system (menadi the `/dev` directory being empty upon initial kernel boot, and then is populated with device nodes as needed.When used this way, one must boot using an initramfs image, which may contain a set of preliminary device nodes as well as the the udev infrastructure
 
 
   
